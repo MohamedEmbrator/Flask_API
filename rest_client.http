@@ -1,0 +1,32 @@
+### GET /api/home
+GET http://localhost:5000/api/home
+
+### POST: Add New Product
+POST http://localhost:5000/api/products
+Content-Type: application/json
+
+{
+  "title": "Test Title",
+  "description": "Test Description",
+  "price": 10.99
+}
+
+
+### GET: Get All Products Data
+GET http://localhost:5000/api/products
+
+### GET: Get Single Product Data
+GET http://localhost:5000/api/products/<int:product_id>
+
+### PUT: Update Product Data
+PUT http://localhost:5000/api/products/<int:product_id>
+Content-Type: application/json
+
+{
+  "title": "Test Title",
+  "description": "Test Description",
+  "price": 12.99
+}
+
+### DELETE: Delete Product Data
+DELETE http://localhost:5000/api/products/<int:product_id>
